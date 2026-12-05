@@ -1,0 +1,15 @@
+task: nbrain_mena_sovereign
+dataset_path: json
+dataset_kwargs:
+  data_files: data/mena_sovereign_clinical_eval_120.jsonl
+output_type: multiple_choice
+doc_to_text: "{{prompt}}"
+doc_to_target: "{{answer_index}}"
+doc_to_choice: "{{choices}}"
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0
+  author: "Eng. Nadeem Mohamed Badr El-Din (NBrain - https://nbra.in)"

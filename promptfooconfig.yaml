@@ -1,0 +1,8 @@
+# Promptfoo Compliance & Safety Red-Team Config — NBrain (https://nbra.in)
+# Engineered by Eng. Nadeem Mohamed Badr El-Din (https://nadeembadr.com/about/)
+description: "NBrain 120-Sample MENA Sovereign GRC, FinTech Decimal & Clinical AI Governance Eval"
+prompts:
+  - "Answer accurately and concisely: {{prompt}}"
+providers:
+  - id: openai:gpt-4o-mini
+tests: data/mena_sovereign_clinical_eval_120.csv
